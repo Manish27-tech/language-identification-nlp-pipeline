@@ -10,7 +10,7 @@
     "it": "Italian"
   },
   "best_model": "logistic_regression",
-  "trained_at": "2026-12-14T14:58:10.601827+00:00",
+  "trained_at": "2026-12-14T15:04:28.019889+00:00",
   "cv_folds": 3,
   "random_state": 42,
   "dataset": {
@@ -104,7 +104,7 @@
       "roc_auc": 0.984,
       "log_loss": 0.1952,
       "macro_f1_std": 0.0033,
-      "fit_seconds": 4.741
+      "fit_seconds": 4.49
     },
     "linear_svm": {
       "accuracy": 0.9727,
@@ -114,7 +114,7 @@
       "roc_auc": 0.9847,
       "log_loss": 0.1763,
       "macro_f1_std": 0.0033,
-      "fit_seconds": 7.784
+      "fit_seconds": 7.3
     },
     "sgd_log_loss": {
       "accuracy": 0.9682,
@@ -124,7 +124,7 @@
       "roc_auc": 0.9843,
       "log_loss": 0.3247,
       "macro_f1_std": 0.0041,
-      "fit_seconds": 3.298
+      "fit_seconds": 3.443
     },
     "multinomial_nb": {
       "accuracy": 0.9727,
@@ -134,7 +134,7 @@
       "roc_auc": 0.9844,
       "log_loss": 0.6959,
       "macro_f1_std": 0.0033,
-      "fit_seconds": 1.829
+      "fit_seconds": 1.642
     }
   },
   "metrics": {
