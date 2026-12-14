@@ -1,0 +1,143 @@
+{
+  "accuracy": 0.9625,
+  "balanced_accuracy": 0.9627,
+  "macro_f1": 0.9625,
+  "weighted_f1": 0.9625,
+  "roc_auc": 0.9772,
+  "log_loss": 0.249,
+  "confusion_matrix": [
+    [
+      151,
+      1,
+      0,
+      3,
+      0,
+      1
+    ],
+    [
+      2,
+      155,
+      2,
+      0,
+      3,
+      0
+    ],
+    [
+      2,
+      0,
+      154,
+      0,
+      3,
+      0
+    ],
+    [
+      4,
+      3,
+      2,
+      155,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      2,
+      1,
+      152,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      157
+    ]
+  ],
+  "labels": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "pt",
+    "it"
+  ],
+  "per_class": [
+    {
+      "code": "en",
+      "name": "English",
+      "precision": 0.9437,
+      "recall": 0.9679,
+      "f1": 0.9557,
+      "support": 156
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "precision": 0.9688,
+      "recall": 0.9568,
+      "f1": 0.9627,
+      "support": 162
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "precision": 0.9625,
+      "recall": 0.9686,
+      "f1": 0.9655,
+      "support": 159
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "precision": 0.9688,
+      "recall": 0.9394,
+      "f1": 0.9538,
+      "support": 165
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "precision": 0.95,
+      "recall": 0.956,
+      "f1": 0.953,
+      "support": 159
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "precision": 0.9812,
+      "recall": 0.9874,
+      "f1": 0.9843,
+      "support": 159
+    }
+  ],
+  "top_confusions": [
+    {
+      "observed": "de",
+      "predicted": "en",
+      "count": 4
+    },
+    {
+      "observed": "en",
+      "predicted": "de",
+      "count": 3
+    },
+    {
+      "observed": "es",
+      "predicted": "pt",
+      "count": 3
+    },
+    {
+      "observed": "fr",
+      "predicted": "pt",
+      "count": 3
+    },
+    {
+      "observed": "de",
+      "predicted": "es",
+      "count": 3
+    }
+  ]
+}
