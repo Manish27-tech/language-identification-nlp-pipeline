@@ -1,0 +1,42 @@
+[
+  {
+    "feature": "text",
+    "group": "orthography",
+    "importance": 0.7795
+  },
+  {
+    "feature": "char_count",
+    "group": "shape",
+    "importance": 0.0798
+  },
+  {
+    "feature": "non_ascii_ratio",
+    "group": "orthography",
+    "importance": 0.0707
+  },
+  {
+    "feature": "word_count",
+    "group": "shape",
+    "importance": 0.0568
+  },
+  {
+    "feature": "unique_char_ratio",
+    "group": "shape",
+    "importance": 0.0037
+  },
+  {
+    "feature": "diacritic_count",
+    "group": "orthography",
+    "importance": 0.0016
+  },
+  {
+    "feature": "question_count",
+    "group": "punctuation",
+    "importance": 0.0
+  },
+  {
+    "feature": "exclamation_count",
+    "group": "punctuation",
+    "importance": 0.0
+  }
+]
