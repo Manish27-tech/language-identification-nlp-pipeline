@@ -1,0 +1,342 @@
+{
+  "project": "language-identification-nlp-pipeline",
+  "task": "six-language synthetic text identification",
+  "languages": {
+    "en": "English",
+    "es": "Spanish",
+    "fr": "French",
+    "de": "German",
+    "pt": "Portuguese",
+    "it": "Italian"
+  },
+  "best_model": "logistic_regression",
+  "trained_at": "2026-12-14T14:58:10.601827+00:00",
+  "cv_folds": 3,
+  "random_state": 42,
+  "dataset": {
+    "train_rows": 3840,
+    "test_rows": 960,
+    "language_count": 6,
+    "languages": [
+      {
+        "code": "en",
+        "name": "English",
+        "train_rows": 640,
+        "test_rows": 156,
+        "share_train": 0.1667
+      },
+      {
+        "code": "es",
+        "name": "Spanish",
+        "train_rows": 633,
+        "test_rows": 162,
+        "share_train": 0.1648
+      },
+      {
+        "code": "fr",
+        "name": "French",
+        "train_rows": 647,
+        "test_rows": 159,
+        "share_train": 0.1685
+      },
+      {
+        "code": "de",
+        "name": "German",
+        "train_rows": 637,
+        "test_rows": 165,
+        "share_train": 0.1659
+      },
+      {
+        "code": "pt",
+        "name": "Portuguese",
+        "train_rows": 648,
+        "test_rows": 159,
+        "share_train": 0.1688
+      },
+      {
+        "code": "it",
+        "name": "Italian",
+        "train_rows": 635,
+        "test_rows": 159,
+        "share_train": 0.1654
+      }
+    ],
+    "stat_features": [
+      "char_count",
+      "word_count",
+      "diacritic_count",
+      "non_ascii_ratio",
+      "unique_char_ratio",
+      "question_count",
+      "exclamation_count"
+    ],
+    "mean_char_count_train": 103.8,
+    "mean_word_count_train": 16.0,
+    "non_ascii_rate_train": 0.6331,
+    "diacritic_rate_train": 0.6331
+  },
+  "features": {
+    "text": {
+      "column": "text",
+      "char_tfidf": "char_wb 2-4 grams, sublinear, max 7000"
+    },
+    "stats": {
+      "features": [
+        "char_count",
+        "word_count",
+        "diacritic_count",
+        "non_ascii_ratio",
+        "unique_char_ratio",
+        "question_count",
+        "exclamation_count"
+      ],
+      "impute": "median",
+      "scale": "standard"
+    },
+    "feature_count": 8
+  },
+  "cv_scores": {
+    "logistic_regression": {
+      "accuracy": 0.9727,
+      "balanced_accuracy": 0.9727,
+      "macro_f1": 0.9727,
+      "weighted_f1": 0.9727,
+      "roc_auc": 0.984,
+      "log_loss": 0.1952,
+      "macro_f1_std": 0.0033,
+      "fit_seconds": 4.741
+    },
+    "linear_svm": {
+      "accuracy": 0.9727,
+      "balanced_accuracy": 0.9727,
+      "macro_f1": 0.9727,
+      "weighted_f1": 0.9727,
+      "roc_auc": 0.9847,
+      "log_loss": 0.1763,
+      "macro_f1_std": 0.0033,
+      "fit_seconds": 7.784
+    },
+    "sgd_log_loss": {
+      "accuracy": 0.9682,
+      "balanced_accuracy": 0.9683,
+      "macro_f1": 0.9682,
+      "weighted_f1": 0.9682,
+      "roc_auc": 0.9843,
+      "log_loss": 0.3247,
+      "macro_f1_std": 0.0041,
+      "fit_seconds": 3.298
+    },
+    "multinomial_nb": {
+      "accuracy": 0.9727,
+      "balanced_accuracy": 0.9727,
+      "macro_f1": 0.9727,
+      "weighted_f1": 0.9727,
+      "roc_auc": 0.9844,
+      "log_loss": 0.6959,
+      "macro_f1_std": 0.0033,
+      "fit_seconds": 1.829
+    }
+  },
+  "metrics": {
+    "accuracy": 0.9625,
+    "balanced_accuracy": 0.9627,
+    "macro_f1": 0.9625,
+    "weighted_f1": 0.9625,
+    "roc_auc": 0.9772,
+    "log_loss": 0.249,
+    "confusion_matrix": [
+      [
+        151,
+        1,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        2,
+        155,
+        2,
+        0,
+        3,
+        0
+      ],
+      [
+        2,
+        0,
+        154,
+        0,
+        3,
+        0
+      ],
+      [
+        4,
+        3,
+        2,
+        155,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        152,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        157
+      ]
+    ],
+    "labels": [
+      "en",
+      "es",
+      "fr",
+      "de",
+      "pt",
+      "it"
+    ],
+    "per_class": [
+      {
+        "code": "en",
+        "name": "English",
+        "precision": 0.9437,
+        "recall": 0.9679,
+        "f1": 0.9557,
+        "support": 156
+      },
+      {
+        "code": "es",
+        "name": "Spanish",
+        "precision": 0.9688,
+        "recall": 0.9568,
+        "f1": 0.9627,
+        "support": 162
+      },
+      {
+        "code": "fr",
+        "name": "French",
+        "precision": 0.9625,
+        "recall": 0.9686,
+        "f1": 0.9655,
+        "support": 159
+      },
+      {
+        "code": "de",
+        "name": "German",
+        "precision": 0.9688,
+        "recall": 0.9394,
+        "f1": 0.9538,
+        "support": 165
+      },
+      {
+        "code": "pt",
+        "name": "Portuguese",
+        "precision": 0.95,
+        "recall": 0.956,
+        "f1": 0.953,
+        "support": 159
+      },
+      {
+        "code": "it",
+        "name": "Italian",
+        "precision": 0.9812,
+        "recall": 0.9874,
+        "f1": 0.9843,
+        "support": 159
+      }
+    ],
+    "top_confusions": [
+      {
+        "observed": "de",
+        "predicted": "en",
+        "count": 4
+      },
+      {
+        "observed": "en",
+        "predicted": "de",
+        "count": 3
+      },
+      {
+        "observed": "es",
+        "predicted": "pt",
+        "count": 3
+      },
+      {
+        "observed": "fr",
+        "predicted": "pt",
+        "count": 3
+      },
+      {
+        "observed": "de",
+        "predicted": "es",
+        "count": 3
+      }
+    ]
+  },
+  "group_importance": [
+    {
+      "group": "orthography",
+      "importance": 0.8518,
+      "share": 0.8586
+    },
+    {
+      "group": "shape",
+      "importance": 0.1403,
+      "share": 0.1414
+    },
+    {
+      "group": "punctuation",
+      "importance": 0.0,
+      "share": 0.0
+    }
+  ],
+  "feature_importance": [
+    {
+      "feature": "text",
+      "group": "orthography",
+      "importance": 0.7795
+    },
+    {
+      "feature": "char_count",
+      "group": "shape",
+      "importance": 0.0798
+    },
+    {
+      "feature": "non_ascii_ratio",
+      "group": "orthography",
+      "importance": 0.0707
+    },
+    {
+      "feature": "word_count",
+      "group": "shape",
+      "importance": 0.0568
+    },
+    {
+      "feature": "unique_char_ratio",
+      "group": "shape",
+      "importance": 0.0037
+    },
+    {
+      "feature": "diacritic_count",
+      "group": "orthography",
+      "importance": 0.0016
+    },
+    {
+      "feature": "question_count",
+      "group": "punctuation",
+      "importance": 0.0
+    },
+    {
+      "feature": "exclamation_count",
+      "group": "punctuation",
+      "importance": 0.0
+    }
+  ]
+}
