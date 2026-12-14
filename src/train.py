@@ -51,6 +51,11 @@ def _examples(features, target, probabilities, model) -> list[dict]:
         if not len(matches):
             continue
         index = int(matches[0])
+        for candidate in matches:
+            candidate = int(candidate)
+            if str(model.predict(features.iloc[[candidate]])[0]) == code:
+                index = candidate
+                break
         profile = features.iloc[index].to_dict()
         text = str(profile["text"])
         row = features.iloc[[index]]
