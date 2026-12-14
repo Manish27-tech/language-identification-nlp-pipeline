@@ -1,0 +1,17 @@
+[
+  {
+    "group": "orthography",
+    "importance": 0.8518,
+    "share": 0.8586
+  },
+  {
+    "group": "shape",
+    "importance": 0.1403,
+    "share": 0.1414
+  },
+  {
+    "group": "punctuation",
+    "importance": 0.0,
+    "share": 0.0
+  }
+]
