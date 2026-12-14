@@ -1,0 +1,20 @@
+{
+  "text": {
+    "column": "text",
+    "char_tfidf": "char_wb 2-4 grams, sublinear, max 7000"
+  },
+  "stats": {
+    "features": [
+      "char_count",
+      "word_count",
+      "diacritic_count",
+      "non_ascii_ratio",
+      "unique_char_ratio",
+      "question_count",
+      "exclamation_count"
+    ],
+    "impute": "median",
+    "scale": "standard"
+  },
+  "feature_count": 8
+}
