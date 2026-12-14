@@ -1,0 +1,9 @@
+feature,group,importance
+text,orthography,0.7795
+char_count,shape,0.0798
+non_ascii_ratio,orthography,0.0707
+word_count,shape,0.0568
+unique_char_ratio,shape,0.0037
+diacritic_count,orthography,0.0016
+question_count,punctuation,0.0
+exclamation_count,punctuation,0.0
