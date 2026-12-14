@@ -1,0 +1,62 @@
+{
+  "train_rows": 3840,
+  "test_rows": 960,
+  "language_count": 6,
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "train_rows": 640,
+      "test_rows": 156,
+      "share_train": 0.1667
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "train_rows": 633,
+      "test_rows": 162,
+      "share_train": 0.1648
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "train_rows": 647,
+      "test_rows": 159,
+      "share_train": 0.1685
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "train_rows": 637,
+      "test_rows": 165,
+      "share_train": 0.1659
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "train_rows": 648,
+      "test_rows": 159,
+      "share_train": 0.1688
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "train_rows": 635,
+      "test_rows": 159,
+      "share_train": 0.1654
+    }
+  ],
+  "stat_features": [
+    "char_count",
+    "word_count",
+    "diacritic_count",
+    "non_ascii_ratio",
+    "unique_char_ratio",
+    "question_count",
+    "exclamation_count"
+  ],
+  "mean_char_count_train": 103.8,
+  "mean_word_count_train": 16.0,
+  "non_ascii_rate_train": 0.6331,
+  "diacritic_rate_train": 0.6331
+}
